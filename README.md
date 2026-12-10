@@ -5,7 +5,7 @@
 ## The assistant
 *[TPA Query Assistant]* for the fictional Sunrise Multispeciality Hospital,
 built as a Gemini Gem 
-Try it: [share link, if available]
+Try it: [(https://claude.ai/share/015fa917-fea6-4cc9-9787-87d24cdad822)]
 ## How it works
 A 7-block system prompt: role, audience, knowledge, task rules, format,
 guardrails, escalation. See system_prompt_v2.md.
