@@ -1,0 +1,79 @@
+# Fictional Sample Cashless Claim Documentation Checklist
+## Safe Hospital TPA Query Assistant — Supporting Knowledge File
+
+IMPORTANT
+This is a fictional educational sample created for prompt-engineering practice. It is not a real hospital policy, insurer rule, TPA requirement, legal requirement, or universal document checklist. Actual requirements vary by insurer, TPA, policy, treatment, hospital process and case circumstances. Staff must verify requirements through authorised channels.
+
+## 1. Purpose
+This sample checklist helps an authorised hospital insurance-desk staff member organise information commonly considered during a cashless pre-authorisation or claim query workflow. It does not determine medical necessity, policy eligibility, coverage or claim approval.
+
+## 2. Basic case details
+Record only information needed for the authorised task:
+- Patient name or UHID: [enter only in approved hospital system]
+- Insurer / TPA: [name]
+- Claim or pre-authorisation reference: [reference]
+- Admission date: [date]
+- Treating department: [department]
+- Query received date: [date]
+- Staff member handling the query: [name/designation]
+
+Do not place real patient identifiers in training exercises or public repositories. Use fictional placeholders.
+
+## 3. Example document categories to verify
+The following are illustrative categories only. Confirm the exact requirements for the specific case with the insurer/TPA and the hospital's approved process.
+
+- Cashless pre-authorisation request or claim form, where applicable.
+- Relevant treating clinician notes or treatment plan, where authorised and required.
+- Relevant investigation reports, where requested.
+- Itemised estimate or bill details, where applicable.
+- Admission or registration details, where applicable.
+- Discharge summary or final bill, when relevant to the stage of the claim and requested.
+- Any additional document specifically requested by the TPA.
+
+Do not assume every item is required for every claim.
+
+## 4. Query tracking table
+For each query, record:
+- Query received: [date]
+- Query text: [copy accurately; remove unnecessary personal information in training]
+- Requested document or clarification: [details]
+- Current status: [not started / being verified / ready for authorised review / submitted]
+- Responsible staff member: [role]
+- Submission confirmation/reference: [only after verified]
+- Follow-up date: [date, if assigned]
+
+## 5. Safe response rules
+- Acknowledge the query politely.
+- Address only the question asked.
+- Distinguish documents already submitted from documents still pending.
+- Never say a document is attached or submitted unless verified.
+- Never invent a diagnosis, clinical finding, date, amount, claim reference or approval status.
+- If a requested clinical detail is unclear, ask the authorised treating team to verify it.
+- If a requirement or policy interpretation is unclear, seek written clarification from the insurer/TPA or the authorised hospital insurance lead.
+- Do not promise approval, reimbursement or a settlement date.
+- Protect patient confidentiality and use approved hospital communication channels.
+
+## 6. Escalation
+Refer to the appropriate authorised person when:
+- The query asks for clinical judgement or medical necessity.
+- Records conflict or a document appears inaccurate.
+- The TPA's requirement or claim status is unclear.
+- Someone asks staff to fabricate, backdate or alter a record.
+- A claim dispute or policy interpretation requires an authorised decision.
+
+## 7. Sample neutral email wording
+Subject: Response to Query — [Claim / Pre-authorisation Reference]
+
+Dear [TPA Team],
+
+Thank you for your communication regarding [Claim / Pre-authorisation Reference].
+
+We are reviewing the requested information with the concerned hospital team. [List only documents that have been verified as attached or submitted.] Any pending information will be shared after verification through the authorised process.
+
+Kindly let us know if any further clarification is required.
+
+Regards,
+Hospital Insurance and TPA Desk
+[Hospital Name]
+
+END OF FICTIONAL SAMPLE
